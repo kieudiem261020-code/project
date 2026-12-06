@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User manager</title>
+    <link rel="stylesheet" href="../css/user-manager.css" />
+  </head>
+  <body>
+    <div class="page-frame">
+    <header class="page-header"></header>
+      
+    <div class="dashboard-container">
+    <div class="dashboard-layout">
+
+      <aside class="sidebar">
+        <a href="./user-manager.html" class="sidebar-logo-link">
+          <img
+          src="../public/images/Link.png"
+          alt="Trello"
+          class="=trello-logo-full"
+          />
+        </a>
+        <div class="sidebar-main">
+          <p class="sidebar-section-title">YOUR DASHBOARD</p>
+          <nav class="sidebar-nav">
+            <a href="./user-manager.html" class="nav-item active" id="nav-user-dashboard">
+              <span class="nav-icon">&#9783;</span>
+              <span>User dashboard</span>
+            </a>
+            <a href="./form-create-user.html" class="nav-item" id="nav-user-management">
+              <span class="nav-icon">&#9734;</span>
+              <span>Add new user</span>
+            </a>
+            <hr class="nav-separator"/>
+            <button type="button" class="nav-item" id="btn-sign-out">
+              <span class="nav-icon">&#9647;</span>
+              <span>Sign out</span>
+            </button>
+          </nav>
+        </div>
+        </aside>
+      
+      <!-- Nội dung chính của trang -->
+      <main class="main-content">
+        <div class="page-heading-row">
+          <h1 class="page-title">
+            <span class="title-icon">&#9776</span>
+            <span> User Management  </span>
+          </h1>
+          </div>
+          <section class="toolbar">
+            <div class="search-box">
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search user by name"
+                />
+                <span class="search-icon">&#128269;</span>
+            </div>
+          </section>
+        <section class="table-wrapper">
+          <table class="user-table" id="user-table">
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Birthday</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="user-table-body">
+              <!-- User rows will be dynamically added here -->
+            </tbody>
+        </section>
+        <footer class="pagination-wrapper" aria-label="Pagination">
+          <button type="button" class="page-btn" id="prev-page" title="Previous page">
+            &larr;
+          </button>
+          <div class="page-numbers" id="page-numbers"></div>
+          <button type="button" class="page-btn" id="next-page" title="Next page">
+            &rarr;
+          </button>
+          
+      </main>
+      </div>
+    </div>
+    </div>
+      
+  </body>
+</html>

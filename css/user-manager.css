@@ -1,0 +1,190 @@
+/*reset css*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+.page-frame {
+  width: 100%;
+  max-width: 1440px;
+  height: 718px;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+/*header*/
+.page-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 48px;
+    padding: 0 16px;
+    background-color: #F8F9FA;
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 1px 10px rgba(0,0,0,0.15) ;
+    box-sizing: border-box;
+}
+.trello-logo-full{
+    width: 80px;
+    height: 16.35px;
+    display: block;
+    object-fit: contain;
+}
+.dashboard-container{
+  width: 100%;
+  max-width: 1440px;
+  min-height: 670px;
+  display: flex;
+  align-items: flex-start;
+  margin: 0 auto;
+  padding: 8px 16px 16px 16px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+.sidebar{
+    width: 240px;
+    height: 670px;
+    border: 1px solid #DEE2E6;
+    background-color: #F8F9FA;
+    flex-shrink: 0;
+}
+.sidebar-main{
+  width: 1200px;
+  min-height: 670px;
+  background-color: #F8F9FA;
+}
+.sidebar-main {
+  margin: 40px 0 8px 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14.4px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  color: rgba(33, 37, 41, 0.75);
+}
+.sidebar-nav{
+  display: flex;
+  flex-direction: column;
+  width: 238px;
+}
+.nav-item{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 238px;
+  height: 40px;
+  padding: 10px 10px 10px 30px;
+  border: none;
+  background: transparent;
+  color: rgba(33,37,41,0.75);
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+}
+.nav-item.active {
+  color: #0d6efd;
+  background-color: rgba(13, 110, 253, 0.1);
+}
+.nav-separator {
+  width: 100%;
+  height: 1px;
+  margin: 6px 0;
+  border: none;
+  background-color: #dee2e6;
+}
+.nav-item span:last-child {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 14.4px;
+  letter-spacing: 0px;
+  text-transform: none;
+}
+.nav-icon{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  line-height: 1px;
+  flex-shrink: 0;
+}
+#nav-user-management{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 230px;
+  height: 40px;
+  padding: 10px 12px 10px 16px;
+  color: rgba(33, 37, 41, 0.75);
+  text-decoration: none;
+}
+#nav-user-management span:last-child{
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 14.4px;
+  letter-spacing: 0px;
+}
+
+#btn-sign-out{
+  width: 238px;
+  height: 40px;
+  padding: 10px 12px 10px 16px;
+  color: #0d6efd;
+}
+#btn-sign-out span:last-child {
+  font-size: 14px;
+  line-height: 21px;
+  color: #0d6efd;
+}
+.main-container{
+  flex: 1;
+  min-width: 0;
+  padding-left: 24px;
+  box-sizing: border-box;
+}
+.main-container {
+  flex: 1;
+  min-width: 0;
+  padding: 24px 32px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+.page-heading-row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #dee2e6;
+  box-sizing: border-box;
+}
+.page-title{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  color: #212529;
+}
+.title-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
